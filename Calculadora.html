@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CalculadoraStyle.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <title>Calculadora web</title>
+</head>
+<body>
+
+    <h1>Calculadora web 1</h1>
+    <div class="calculadora">
+        <input type="text" disabled id="display">
+        <div class="btns">
+            <button onclick="clear_Display()"><ion-icon name="trash-outline"></ion-icon></button>
+            <button onclick="delete_last()"><ion-icon name="chevron-back-circle-outline"></ion-icon></button>
+            <button onclick="insert_to_Display('/')">/</button>
+            <button onclick="insert_to_Display('*')">*</button>
+            <button onclick="insert_to_Display('1')">1</button>
+            <button onclick="insert_to_Display('2')">2</button>
+            <button onclick="insert_to_Display('3')">3</button>
+            <button onclick="insert_to_Display('-')">-</button>
+            <button onclick="insert_to_Display('4')">4</button>
+            <button onclick="insert_to_Display('5')">5</button>
+            <button onclick="insert_to_Display('6')">6</button>
+            <button onclick="insert_to_Display('+')">+</button>
+            <button onclick="insert_to_Display('7')">7</button>
+            <button onclick="insert_to_Display('8')">8</button>
+            <button onclick="insert_to_Display('9')">9</button>
+            <button onclick="insert_to_Display('0')" class="btn_0">0</button>
+            <button onclick="insert_to_Display('.')">.</button>
+            <button onclick="result('=')" class="btn_result">=</button>
+        </div>
+    </div>
+<script src="CalculadoraBack.js"></script>
+</body>
+</html>
